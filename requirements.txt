@@ -1,0 +1,13 @@
+# Floor-pinned to known-good versions. Bump up freely; LangChain APIs are
+# stable across minor versions in the current line.
+
+langchain>=0.3.27,<0.4
+langchain-core>=0.3.78,<0.4
+langchain-groq>=0.3.0,<2
+langgraph>=0.6.0,<0.7
+langgraph-checkpoint>=2.1.0,<3
+pydantic>=2.10,<3
+streamlit>=1.40,<2
+python-dotenv>=1.0,<2
+
+pytest>=8,<10
